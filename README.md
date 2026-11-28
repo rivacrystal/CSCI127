@@ -1,6 +1,6 @@
 # CSCI127
 
-Work done for Hunter College's CSCI127 class.
+Work done for Hunter College's CSCI127 class, introduction to computer science. Almost entirely Python practice.
 
 
 
